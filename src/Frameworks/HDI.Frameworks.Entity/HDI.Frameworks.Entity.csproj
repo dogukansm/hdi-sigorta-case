@@ -1,0 +1,42 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Dto\" />
+    <None Remove="Enum\" />
+    <None Remove="Model\" />
+    <None Remove="Dto\Agreement\" />
+    <None Remove="Dto\Partner\" />
+    <None Remove="Dto\Keyword\" />
+    <None Remove="Dto\BusinessTopic\" />
+    <None Remove="Dto\Forecast\" />
+    <None Remove="Dto\FinancialStatement\" />
+    <None Remove="Dto\Auth\" />
+    <None Remove="Dto\Tenant\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Dto\" />
+    <Folder Include="Enum\" />
+    <Folder Include="Model\" />
+    <Folder Include="Dto\Agreement\" />
+    <Folder Include="Dto\Partner\" />
+    <Folder Include="Dto\Keyword\" />
+    <Folder Include="Dto\BusinessTopic\" />
+    <Folder Include="Dto\Forecast\" />
+    <Folder Include="Dto\FinancialStatement\" />
+    <Folder Include="Dto\Forecast\" />
+    <Folder Include="Dto\Auth\" />
+    <Folder Include="Dto\Tenant\" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="8.0.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\HDI.Frameworks.Core\HDI.Frameworks.Core.csproj" />
+  </ItemGroup>
+</Project>

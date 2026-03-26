@@ -1,0 +1,59 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Clients", "Clients", "{FB8C62BA-3315-4310-9F10-F8A9D3FB09CF}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Frameworks", "Frameworks", "{A95D1CC4-B44C-46E7-B832-DFE34786D3D6}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Services", "Services", "{D74A5AAE-8481-4E91-9DE4-B295EA258792}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HDI.Frameworks.Business", "Frameworks\HDI.Frameworks.Business\HDI.Frameworks.Business.csproj", "{476A7F27-77EE-4F08-AF14-672716D3A782}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HDI.Frameworks.Core", "Frameworks\HDI.Frameworks.Core\HDI.Frameworks.Core.csproj", "{FC66671C-D2C4-44F5-9970-1B76F3E0D911}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HDI.Frameworks.Entity", "Frameworks\HDI.Frameworks.Entity\HDI.Frameworks.Entity.csproj", "{99298E0F-A937-4242-8C15-EF4CF5660E03}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HDI.Frameworks.Repository", "Frameworks\HDI.Frameworks.Repository\HDI.Frameworks.Repository.csproj", "{2106294A-22B3-40E4-ADE3-22482C81B985}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HDI.Services.Api", "Services\HDI.Services.Api\HDI.Services.Api.csproj", "{7645B3CD-7904-45E6-A8F8-65DDD631711A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{476A7F27-77EE-4F08-AF14-672716D3A782}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{476A7F27-77EE-4F08-AF14-672716D3A782}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{476A7F27-77EE-4F08-AF14-672716D3A782}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{476A7F27-77EE-4F08-AF14-672716D3A782}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FC66671C-D2C4-44F5-9970-1B76F3E0D911}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FC66671C-D2C4-44F5-9970-1B76F3E0D911}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FC66671C-D2C4-44F5-9970-1B76F3E0D911}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FC66671C-D2C4-44F5-9970-1B76F3E0D911}.Release|Any CPU.Build.0 = Release|Any CPU
+		{99298E0F-A937-4242-8C15-EF4CF5660E03}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{99298E0F-A937-4242-8C15-EF4CF5660E03}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{99298E0F-A937-4242-8C15-EF4CF5660E03}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{99298E0F-A937-4242-8C15-EF4CF5660E03}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2106294A-22B3-40E4-ADE3-22482C81B985}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2106294A-22B3-40E4-ADE3-22482C81B985}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2106294A-22B3-40E4-ADE3-22482C81B985}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2106294A-22B3-40E4-ADE3-22482C81B985}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7645B3CD-7904-45E6-A8F8-65DDD631711A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7645B3CD-7904-45E6-A8F8-65DDD631711A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7645B3CD-7904-45E6-A8F8-65DDD631711A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7645B3CD-7904-45E6-A8F8-65DDD631711A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{476A7F27-77EE-4F08-AF14-672716D3A782} = {A95D1CC4-B44C-46E7-B832-DFE34786D3D6}
+		{FC66671C-D2C4-44F5-9970-1B76F3E0D911} = {A95D1CC4-B44C-46E7-B832-DFE34786D3D6}
+		{99298E0F-A937-4242-8C15-EF4CF5660E03} = {A95D1CC4-B44C-46E7-B832-DFE34786D3D6}
+		{2106294A-22B3-40E4-ADE3-22482C81B985} = {A95D1CC4-B44C-46E7-B832-DFE34786D3D6}
+		{7645B3CD-7904-45E6-A8F8-65DDD631711A} = {D74A5AAE-8481-4E91-9DE4-B295EA258792}
+	EndGlobalSection
+EndGlobal

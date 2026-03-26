@@ -1,0 +1,40 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Dto\" />
+    <None Remove="Entity\" />
+    <None Remove="Repository\" />
+    <None Remove="Utility\" />
+    <None Remove="Utility\Results\" />
+    <None Remove="Utility\Results\Abstract\" />
+    <None Remove="Utility\Results\Concrete\" />
+    <None Remove="Repository\Abstract\" />
+    <None Remove="Repository\Concrete\" />
+    <None Remove="Dto\Abstract\" />
+    <None Remove="Entity\Abstract\" />
+    <None Remove="Security\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Dto\" />
+    <Folder Include="Entity\" />
+    <Folder Include="Repository\" />
+    <Folder Include="Utility\" />
+    <Folder Include="Utility\Results\" />
+    <Folder Include="Utility\Results\Abstract\" />
+    <Folder Include="Utility\Results\Concrete\" />
+    <Folder Include="Repository\Abstract\" />
+    <Folder Include="Repository\Concrete\" />
+    <Folder Include="Dto\Abstract\" />
+    <Folder Include="Entity\Abstract\" />
+    <Folder Include="Security\" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="8.0.0" />
+  </ItemGroup>
+</Project>
